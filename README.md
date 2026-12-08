@@ -43,3 +43,14 @@ Then open `http://localhost:3000` (or `npm run dev` for Vite HMR dev server).
 ```bash
 npm test
 ```
+
+## Deploy to Vercel
+
+Import this repository into Vercel using the project root. Vercel detects Vite automatically; use `npm run build` as the build command and `dist` as the output directory.
+
+Set these environment variables for the Production environment:
+
+- `VITE_SUPABASE_URL`
+- `VITE_SUPABASE_PUBLISHABLE_KEY`
+
+In Supabase Authentication URL Configuration, set the deployed site URL and add the deployed URL to the redirect allow list. Keep the Supabase service-role key out of Vercel's client-side environment variables.
