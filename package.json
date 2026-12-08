@@ -1,0 +1,23 @@
+{
+  "name": "nexus-website",
+  "version": "1.0.0",
+  "description": "Nexus — Share what's idle, find what you need",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 3000",
+    "start": "vite preview --port 3000",
+    "test": "node tests/supabase-e2e.mjs"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.120.0",
+    "lucide-react": "^1.89.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  }
+}
